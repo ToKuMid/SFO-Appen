@@ -170,9 +170,10 @@ export async function visAndre() {
 
     tom ? h('section', { class: 'kort' }, h('p', { class: 'dempet' }, 'Alle forventede barn er inne.')) : null,
 
-    ikkeSfo.length ? h('details', { class: 'ikke-sfo', id: 'ikke-sfo' },
-      h('summary', {}, `Ikke SFO i dag (${ikkeSfo.length})`),
-      h('p', { class: 'dempet liten' }, 'Kommer et av disse barna likevel, sjekk det inn her. Det lagres som ekstra SFO-dag.'),
+    // Åpen liste med overskrift, som de andre seksjonene (ønske fra SFO-leder, versjon 1.0.1).
+    ikkeSfo.length ? h('section', { class: 'seksjon', id: 'ikke-sfo' },
+      h('h2', { class: 'seksjonstittel' }, `Ikke SFO i dag (${ikkeSfo.length})`),
+      h('p', { class: 'dempet liten ikke-sfo-hjelp' }, 'Kommer et av disse barna likevel, sjekk det inn her. Det lagres som ekstra SFO-dag.'),
       h('ul', { class: 'liste' }, ikkeSfo.map((r) => elevRad(r.elev, {
         lenke: lenkeTil(r),
         handling: knappSjekkInn(r, { stil: '' }),

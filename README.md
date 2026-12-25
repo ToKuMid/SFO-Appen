@@ -8,6 +8,8 @@ Krav og plan står i dokumentet «SFO-appen – kravspesifikasjon og fremdriftsp
 
 **Versjon 1.0.0 er i drift på SFO-telefonen (17. november 2026).** Piloten er avsluttet, og DPIA og kravspesifikasjon er godkjent av skolen. Alle endringer per versjon står i [CHANGELOG.md](CHANGELOG.md). Seksjonene under beskriver hva som ble bygget i hver fase og versjon.
 
+**Versjon 1.0.1:** «Ikke SFO i dag» under Ikke inne er en åpen liste med overskrift og antall, som de andre seksjonene.
+
 **Lagringstid (versjon 1.0.0, K-63).** Skolen har fastsatt at opplysningene lagres i 2 år etter skoleårets slutt. Appen beholder derfor inneværende og de to forrige skoleårene, og sletter det som er eldre automatisk.
 
 **Fase 1 (grunnmur) er bygget:** PWA-skall, lokal database med datamodell og versjon, sikkerhetsregel som blokkerer nettverk, og sikkerhetskopi med eksport og gjenoppretting.

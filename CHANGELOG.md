@@ -2,6 +2,10 @@
 
 Alle versjoner av SFO-appen, nyeste først. Versjonsnummeret står i `sw.js`, `src/versjon.js` og `package.json`, og vises under Mer i appen.
 
+## 1.0.1 – 26. desember 2026
+
+- «Ikke SFO i dag» under Ikke inne er en åpen liste med overskrift og antall, som de andre seksjonene, i stedet for en sammenfoldet liste (ønske fra SFO-leder).
+
 ## 1.0.0 – 17. november 2026
 
 Første ordinære versjon etter pilot (10.–17. november 2026). DPIA og kravspesifikasjon er godkjent av skolen.

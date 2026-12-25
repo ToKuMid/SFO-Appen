@@ -628,24 +628,7 @@ input:focus-visible, textarea:focus-visible { outline: 3px solid var(--primar); 
 h2.seksjonstittel { margin: 0.25rem 0 0; }
 .liste-rad.rad-varsel { border-color: var(--varsel-kant); }
 
-.ikke-sfo summary {
-  min-height: 48px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 0 0.875rem;
-  border: 1px dashed var(--linje-sterk);
-  border-radius: 12px;
-  color: var(--dempet);
-  font-size: 0.9375rem;
-  cursor: pointer;
-  list-style: none;
-}
-.ikke-sfo summary::-webkit-details-marker { display: none; }
-.ikke-sfo summary::after { content: "▾"; }
-.ikke-sfo[open] summary::after { transform: rotate(180deg); }
-.ikke-sfo[open] summary { margin-bottom: 0.5rem; }
-.ikke-sfo > p { margin: 0 0 0.5rem; }
+.ikke-sfo-hjelp { margin: 0; }
 
 .radiogruppe { display: flex; flex-direction: column; gap: 0.5rem; margin: 0.25rem 0 0.75rem; }
 .radiovalg {

@@ -192,6 +192,12 @@ const tall = (s) => Number(String(s).trim());
   await page.waitForTimeout(300);
   ok((await page.$$('#forventet li')).length === forventetFor, '«Avbryt» etter avslutning registrerer ingenting');
 
+  // «Ikke SFO i dag» er en åpen liste med overskrift (versjon 1.0.1)
+  if (await page.$('#ikke-sfo')) {
+    ok(await page.isVisible('#ikke-sfo li') && !(await page.$('#ikke-sfo summary')) && /Ikke SFO i dag \(\d+\)/.test(await page.textContent('#ikke-sfo h2')),
+      '«Ikke SFO i dag» vises som åpen liste med overskrift');
+  }
+
   // Fra elevkortet: «Ikke SFO i dag» og fravær sender tilbake til I dag
   await page.click('[data-fane=andre]');
   await page.click('#forventet li:first-child a.rad-lenke');
